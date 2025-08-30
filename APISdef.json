@@ -1,0 +1,23 @@
+[
+  {
+    "path": "/ping",
+    "method": "GET",
+    "summary": "Ping test endpoint",
+    "response": {"msg": "pong"}
+  },
+  {
+    "path": "/status",
+    "method": "GET",
+    "summary": "Check server status",
+    "response": {"status": "ok"}
+  },
+  {
+    "path": "/custom/{name}",
+    "method": "GET",
+    "summary": "Custom greeting endpoint",
+    "response": null,
+    "schema": {
+      "name": "str"
+    }
+  }
+]
